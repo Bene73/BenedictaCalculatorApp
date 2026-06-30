@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#101010"
+    android:padding="16dp">
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="30dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Benedicta Calculator"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="12dp" />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:id="@+id/resultText"
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:text="0"
+        android:textColor="#FFFFFF"
+        android:textSize="42sp"
+        android:gravity="end|center_vertical"
+        android:padding="16dp" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4">
+
+        <Button android:id="@+id/btnAC" android:text="AC" style="@style/CalcButtonDanger" />
+        <Button android:id="@+id/btnDEL" android:text="DEL" style="@style/CalcButtonDanger" />
+        <Button android:id="@+id/btnPercent" android:text="%" style="@style/CalcButtonScientific" />
+        <Button android:id="@+id/btnSqrt" android:text="√" style="@style/CalcButtonScientific" />
+
+        <Button android:id="@+id/btnSin" android:text="sin" style="@style/CalcButtonScientific" />
+        <Button android:id="@+id/btnCos" android:text="cos" style="@style/CalcButtonScientific" />
+        <Button android:id="@+id/btnTan" android:text="tan" style="@style/CalcButtonScientific" />
+        <Button android:id="@+id/btnLog" android:text="log" style="@style/CalcButtonScientific" />
+
+        <Button android:id="@+id/btnPi" android:text="π" style="@style/CalcButtonScientific" />
+        <Button android:id="@+id/btnE" android:text="e" style="@style/CalcButtonScientific" />
+        <Button android:id="@+id/btnSquare" android:text="x²" style="@style/CalcButtonScientific" />
+        <Button android:id="@+id/btnPlusMinus" android:text="±" style="@style/CalcButtonScientific" />
+
+        <Button android:id="@+id/btn7" android:text="7" style="@style/CalcButtonNumber" />
+        <Button android:id="@+id/btn8" android:text="8" style="@style/CalcButtonNumber" />
+        <Button android:id="@+id/btn9" android:text="9" style="@style/CalcButtonNumber" />
+        <Button android:id="@+id/btnDivide" android:text="÷" style="@style/CalcButtonOperator" />
+
+        <Button android:id="@+id/btn4" android:text="4" style="@style/CalcButtonNumber" />
+        <Button android:id="@+id/btn5" android:text="5" style="@style/CalcButtonNumber" />
+        <Button android:id="@+id/btn6" android:text="6" style="@style/CalcButtonNumber" />
+        <Button android:id="@+id/btnMultiply" android:text="×" style="@style/CalcButtonOperator" />
+
+        <Button android:id="@+id/btn1" android:text="1" style="@style/CalcButtonNumber" />
+        <Button android:id="@+id/btn2" android:text="2" style="@style/CalcButtonNumber" />
+        <Button android:id="@+id/btn3" android:text="3" style="@style/CalcButtonNumber" />
+        <Button android:id="@+id/btnMinus" android:text="-" style="@style/CalcButtonOperator" />
+
+        <Button android:id="@+id/btn0" android:text="0" style="@style/CalcButtonNumber" />
+        <Button android:id="@+id/btnDot" android:text="." style="@style/CalcButtonNumber" />
+        <Button android:id="@+id/btnEqual" android:text="=" style="@style/CalcButtonEqual" />
+        <Button android:id="@+id/btnPlus" android:text="+" style="@style/CalcButtonOperator" />
+
+    </GridLayout>
+
+</LinearLayout>
